@@ -1,40 +1,34 @@
-# Minterviewer — Official Technical Documentation
+# **Minterviewer — Official Technical Documentation**
+Welcome to the official documentation for **Minterviewer**, an AI-driven mentorship and interview-preparation platform designed to enhance the career readiness of students, graduates, and job seekers.  
+The platform provides tools for interview practice, ATS-friendly resume building, AI-generated feedback, and long-term performance tracking through **AI automation**, **real-time collaboration**, and **data-driven evaluation**.
 
-Welcome to the official documentation of **Minterviewer**, an advanced AI-driven mentorship and interview-preparation platform designed to elevate the professional readiness of students, graduates, and job seekers. By integrating artificial intelligence, human mentorship, structured career guidance, and modern web technologies, Minterviewer provides a scalable, interactive, and intelligent ecosystem for employability development.
+---
 
-The system focuses on bridging a critical gap in today’s job market: the lack of accessible, personalized, and effective tools that help individuals practice interviews, build strong resumes, receive expert feedback, and track their long-term progress. Minterviewer addresses this through a carefully engineered combination of **AI automation**, **real-time collaboration**, and **data-driven evaluation**.
+## **Project Architecture — Layered Structure**
+Minterviewer uses a **layered and modular architecture** to ensure scalability, maintainability, and clean separation of concerns.
 
+### **1. Presentation Layer (Frontend)**
+Responsible for rendering the user interface and handling client-side interactions.  
+**Tech:** Next.js (App Router), React, TailwindCSS.
 
-## # Project Architecture – Layered Structure
+### **2. Application Layer (Backend Logic)**
+Handles core workflows, request processing, and server-side operations.  
+**Tech:** Next.js Route Handlers, Node.js.
 
-Minterviewer follows a layered and modular architecture to ensure clean separation of concerns, scalability, and maintainability across all parts of the system.
+### **3. Data Access Layer (Models & Database)**
+Provides structured data management using schema-based models.  
+**Tech:** MongoDB, Mongoose.
 
-Presentation Layer (Frontend):
+### **4. AI Integration Layer**
+Connects to external AI services for resume parsing, CV scoring, and content generation.  
+**Tech:** Google Gemini API, Affinda API.
 
-Responsible for rendering the user interface and managing client-side interactions.
+### **5. Real-Time Communication Layer**
+Enables messaging, live notifications, and real-time updates across the platform.  
+**Tech:** Firestore, Realtime Listeners.
 
-Technologies: Next.js (App Router), React, TailwindCSS.
+### **6. Security Layer**
+Ensures secure authentication, session management, and role-based access control.  
+**Tech:** JWT Authentication, Role-Based Authorization.
 
-Application Layer (Backend Logic):
-
-Handles core application workflows, request processing, and server-side operations.
-
-Technologies: Next.js Route Handlers, Node.js.
-
-Data Access Layer (Models & Database):
-
-Manages structured interaction with the database using schema-based models.
-
-Technologies: MongoDB, Mongoose.
-
-AI Integration Layer (External Services):
-
-Connects to external AI providers for resume analysis and parsing.
-
-Technologies: Google Gemini API, Affinda API.
-
-Real-Time Communication Layer:
-
-Enables messaging, notifications, and live platform updates.
-
-Technologies: Firestore / Realtime Services.
+---
