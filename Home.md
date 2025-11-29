@@ -109,12 +109,6 @@ A core part of the platform includes:
 - CV version history  
 - Mentor feedback summaries  
 
-### **6. Peer-to-Peer Learning Community**
-- Skill exchange between users  
-- Earn points and recognition  
-- Share knowledge  
-- Promote collaboration and leadership skills  
-
 ---
 
 ##  Purpose of This Wiki
