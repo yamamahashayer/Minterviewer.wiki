@@ -15,7 +15,7 @@ This documentation serves as a comprehensive technical reference for contributor
 
 ---
 
-## 🌍 Project Vision
+##  Project Vision
 
 Minterviewer aims to create a **smart, inclusive, and scalable digital ecosystem** that empowers users to:
 - Practice confidently for job interviews  
@@ -28,7 +28,7 @@ The platform merges **machine intelligence** with **human expertise**, offering 
 
 ---
 
-## 🔧 Technologies, Tools & Architecture
+##  Technologies, Tools & Architecture
 
 Minterviewer is built using a modern, component-based, and scalable architecture that separates concerns across frontend, backend, AI services, and data layers.
 
@@ -75,7 +75,7 @@ A core part of the platform includes:
 
 ---
 
-## 🧩 Key Features Breakdown
+##  Key Features Breakdown
 
 ### **1. AI Mock Interview System**
 - Conduct interviews using AI  
@@ -117,7 +117,7 @@ A core part of the platform includes:
 
 ---
 
-## 📘 Purpose of This Wiki
+##  Purpose of This Wiki
 
 This Wiki provides:
 - Full system architecture  
